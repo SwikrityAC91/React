@@ -1,16 +1,33 @@
-# React + Vite
+# React Product App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This is a simple React application that displays products from the DummyJSON API.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Display all products
+- Show product image
+- Show title
+- Show price
+- Show tags
+- Click on a product to view details
+- Loading state
+- Error state
+- No data found state
 
-## React Compiler
+## API Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Products:
+https://dummyjson.com/products
 
-## Expanding the Oxlint configuration
+Single Product:
+https://dummyjson.com/products/1
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## How to Run
+
+```bash
+npm install
+npm install axios
+npm install react-router-dom
+npm run dev
+```
+
